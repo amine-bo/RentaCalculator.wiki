@@ -48,10 +48,10 @@ liquidoAut = cuotaAut + intAut – deduccionesAut
 *cuotaLiquida* = liquidoEst + liquidoAut (lo que hay que pagar)
 #+BEGIN_QUOTE
 #+END_QUOTE
-*retenido* (lo que ya se ha pagado)
+*retenidoTotal* = retenido + intRetenido(lo que ya se ha pagado)
 #+BEGIN_QUOTE
 #+END_QUOTE
-*resultado* = cuotaLiquida – retenido (la diferencia)
+*resultado* = cuotaLiquida – retenidoTotal (la diferencia)
 #+BEGIN_QUOTE
 #+END_QUOTE
 *tasaEfectiva* = resultado / base
