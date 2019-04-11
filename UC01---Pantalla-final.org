@@ -2,9 +2,9 @@
 |Variable	|Nombre	|Tipo	|Restricciones	|R/O|
 |---|---|---|---|---|
 |	|Intereses	|Apartado\*\*	|	|O|
-|intNetos		|\Intereses netos	|Double	|>=0	|R si “Intereses brutos” ausente|
-|intBrutos		|\Intereses brutos	|Double	|>=0	|R si “Intereses netos” y “Intereses retenidos”|
-|intReten		|\Intereses retenidos	|Double	|>=0	|R si “Intereses brutos” ausente|
+|intNetos		|\Intereses netos	|Double	|>=0	|O si “Intereses brutos” y "Intereses retenidos" presentes|
+|intBrutos		|\Intereses brutos	|Double	|>=0	|O si “Intereses netos” y “Intereses retenidos” presentes|
+|intReten		|\Intereses retenidos	|Double	|>=0	|O si “Intereses brutos” y "Intereses netos" presentes|
 |	|Donaciones	|Apartado\*\*	|	|O|
 |donacion		|\Total donado	|Double	|>=0	|R|
 |tiempo		|Más de 3 años donando?	|boolean	|boolean	|O|
