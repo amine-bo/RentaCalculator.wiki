@@ -22,4 +22,4 @@ Si el servidor no devuelve un 201, se muestra un mensaje diciendo que se hará e
 
 Todos los datos se suman, el resultado final será denominado como variable gravamen
 
-[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Calcular-la-declaraci%C3%B3n-de-la-renta][Volver al UC01]]
+|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-inicio][Pantalla anterior]][[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Calcular-la-declaraci%C3%B3n-de-la-renta][Volver al UC01]]|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-final][Pantalla siguiente]]|
