@@ -6,3 +6,6 @@ Aquí están las pantallas, por orden:
 2. [[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-2][Pantalla de situación personal]]
 3. [[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-final][Pantalla de extras, antes del cálculo final (todos los campos son opcionales)]]
 4. [[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-resultado][Pantalla presentando el resultado]]
+
+
+[[https://github.com/amine-bo/RentaCalculator/wiki][Volver al inicio]]
