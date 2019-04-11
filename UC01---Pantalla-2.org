@@ -21,3 +21,5 @@ Si el servidor no devuelve un 201, se muestra un mensaje diciendo que se hará e
 [[https://www.agenciatributaria.es/AEAT.internet/Inicio/_Segmentos_/Ciudadanos/Discapacitados/Minimo_personal__familiar_y_por_discapacidad.shtml][Fuente]]
 
 Todos los datos se suman, el resultado final será denominado como variable gravamen
+
+[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Calcular-la-declaraci%C3%B3n-de-la-renta][Volver al UC01]]
