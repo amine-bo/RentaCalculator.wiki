@@ -115,3 +115,5 @@ Entrada es menor a 30000, así que lo que queda sin tributar (21000-20000) tribu
 #+BEGIN_QUOTE
 El resultado es 810 + 1650 + 200 = 2660
 #+END_QUOTE
+
+|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-final][Pantalla anterior]]|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Calcular-la-declaraci%C3%B3n-de-la-renta][Volver al UC01]]||
