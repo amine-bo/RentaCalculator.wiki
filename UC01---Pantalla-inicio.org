@@ -45,3 +45,6 @@ valor(contrato) => INDEFINIDO=1.55, DEFINIDO=1.60
 
 
 Si el servidor no devuelve un 201, se muestra un mensaje diciendo que se hará el cálculo a partir de los últimos datos registrados, indicando el año.
+
+[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Calcular-la-declaraci%C3%B3n-de-la-renta][Volver al UC01]]
+[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-2][Siguiente pantalla]]
