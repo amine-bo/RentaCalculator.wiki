@@ -66,7 +66,7 @@ Si la base es menor a MINIMO, se indicará el mensaje “Si las retribuciones pr
 MINIMO = 22000
 #+END_QUOTE
 #+BEGIN_QUOTE
-INFIMO = 12000
+INFIMO = 12643
 #+END_QUOTE
 #+BEGIN_QUOTE
 valor(mov) => mov ? 2000 : 0;
