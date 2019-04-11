@@ -9,8 +9,8 @@
 |contrato	|Tipo contrato	|Text	|Enum	|R si “% cotización” y “Cotizado” ausentes|
 |cotizacion	|% cotización	|Double	|0-100	|R si “Tipo contrato” y “Cotizado” ausentes|
 |cotizado	|Cotizado	|Double	|>=0	|R si “Tipo contrato” y “% cotización” ausentes|
-|extrasOrdinarias	|Horas extra ordinarias	|Integer	|>=0	|O, no necesario si "Cotizado" presente|
-|extrasFuerza	|Horas extra por fuerza mayor|	Integer	|>=0	|O, no necesario si "Cotizado" presente|
+|extrasOrdinarias	|Horas extra ordinarias	|Integer	|>=0	|O, no necesario si "Cotizado" presente, podría ocultarse si se rellena "Cotizado"|
+|extrasFuerza	|Horas extra por fuerza mayor|	Integer	|>=0	|O, no necesario si "Cotizado" presente, podría ocultarse si se rellena "Cotizado"|
 
 Para calcular los datos ausentes:
 
