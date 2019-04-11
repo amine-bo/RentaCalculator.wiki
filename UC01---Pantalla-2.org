@@ -1,0 +1,23 @@
+* Pantalla 2
+|Nombre	|Tipo	|Restricciones	|R/O|
+|---|---|---|---|
+|Comunidad Autónoma	|Texto	|Enum	|R|
+|Edad	|Integer	|>12?	|R|
+|Discapacidad	|Texto	|Enum	|O|
+|Acredita necesitar ayuda de 3os o tener movilidad reducida?	|boolean	|boolean	|R si “Discapacidad” presente. Vacío si “Discapacidad” vacío|
+|Hijos	|Lista**	|< 5 & renta anual hijo < 8000€\*	|O|
+|\Edad	|Integer	|>=0 & (<25 OR discapacidad)	|R|
+|\Discapacidad	|Texto	|Enum	|O|
+|Ascendentes	|Apartado**	|	|O|
+|\Edad	|Integer	|>65 OR discapacidad	|R|
+|\Discapacidad	|Texto	|Enum	|O|
+\*Se puede poner en comentario que no se tienen en cuenta los hijos de +25 sin discapacidad ni los que no vivan contigo, ni los que tengan una retna anual de + de 8000€. A partir de los 4 hijos, no afecta al gravamen, así que no vale la pena ponerlos, pero el usuario tiene que priorizar los de menor edad y los discapacitados.
+\*\*Podría ser un botón que abriese una sub-página
+Las constantes se consultan en servidor, en 2019, tienen los siguientes valores:
+ 
+ 
+Si el servidor no devuelve un 201, se muestra un mensaje diciendo que se hará el cálculo a partir de los últimos datos registrados, indicando el año.
+
+[[https://www.agenciatributaria.es/AEAT.internet/Inicio/_Segmentos_/Ciudadanos/Discapacitados/Minimo_personal__familiar_y_por_discapacidad.shtml][Fuente]]
+
+Todos los datos se suman, el resultado final será denominado como variable gravamen
