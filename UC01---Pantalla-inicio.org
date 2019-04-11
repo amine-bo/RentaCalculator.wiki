@@ -1,0 +1,47 @@
+* Pantalla inicio
+
+|Variable	|Nombre	|Tipo	|Restricciones	|R/O|
+|---|---|---|---|---|
+|bruto	|Salario bruto 	|Double	|>=0	|R|
+|retencion	|Retención %	|Double 	|0-100	|R si “Retenido” ausente|
+|retenido	|Retenido	|Double	|>=0	|R si “Retención %” ausente|
+|exentos	|Exentos	|Double	|>=0	|O|
+|contrato	|Tipo contrato	|Text	|Enum	|R si “% cotización” y “Cotizado” ausentes|
+|cotizacion	|% cotización	|Double	|0-100	|R si “Tipo contrato” y “Cotizado” ausentes|
+|cotizado	|Cotizado	|Double	|>=0	|R si “Tipo contrato” y “% cotización” ausentes|
+|extrasOrdinarias	|Horas extra ordinarias	|Integer	|>=0	|O|
+|extrasFuerza	|Horas extra por fuerza mayor|	Integer	|>=0	|O|
+
+Para calcular los datos ausentes:
+
+#+BEGIN_QUOTE
+retenido = bruto * retencion / 100
+#+END_QUOTE
+#+BEGIN_QUOTE
+cotizacion = valor(contrato) [+ CONTIN_COM + FORMACION]
+#+END_QUOTE
+#+BEGIN_QUOTE
+cotizado = ( bruto + exentos )* cotizacion/100 + extrasOrdinarias * COTIZ_ORDIN/100 + extrasFuerza * COTIZ_FUERZA/100
+#+END_QUOTE
+
+
+ Las constantes se consultan en servidor, en 2019, tienen los siguientes valores:
+
+#+BEGIN_QUOTE
+CONTIN_COM = 4.70
+#+END_QUOTE
+#+BEGIN_QUOTE
+FORMACION = 0.10
+#+END_QUOTE
+#+BEGIN_QUOTE
+COTIZ_ORDIN = 4.70
+#+END_QUOTE
+#+BEGIN_QUOTE
+COTIZ_FUERZA = 2.00
+#+END_QUOTE
+#+BEGIN_QUOTE
+valor(contrato) => INDEFINIDO=1.55, DEFINIDO=1.60
+#+END_QUOTE
+
+
+Si el servidor no devuelve un 201, se muestra un mensaje diciendo que se hará el cálculo a partir de los últimos datos registrados, indicando el año.
