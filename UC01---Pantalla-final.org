@@ -7,7 +7,7 @@
 |intReten		|\Intereses retenidos	|Double	|>=0	|O si “Intereses brutos” y "Intereses netos" presentes|
 |	|Donaciones	|Apartado\*\*	|	|O|
 |donacion		|\Total donado	|Double	|>=0	|R|
-|tiempo		|Más de 3 años donando?	|boolean	|boolean	|O|
+|tiempo		|\Más de 3 años donando?	|boolean	|boolean	|O|
 |	|Deducciones estatales	|Apartado\*\*	|	|O|
 |deduccEst		|\Deducciones	|Double	|>=0	|R|
 |	|Deducciones autonómicas	|Apartado\*\*	|	|O|
