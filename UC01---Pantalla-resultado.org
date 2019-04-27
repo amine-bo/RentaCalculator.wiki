@@ -34,10 +34,10 @@ desDonaFinal = desDona < 0.1 * base ? desDona:0.1*base
 *donacionEfectiva* = donacion - desDonaFinal
 
 #+BEGIN_QUOTE
-deduccionesEst = deduccEst + desDona / 2
+deduccionesEst = deduccEst + desDonaFinal/ 2
 #+END_QUOTE
 #+BEGIN_QUOTE
-deduccionesAut = deduccAut + desDona / 2
+deduccionesAut = deduccAut + desDonaFinal/ 2
 #+END_QUOTE
 #+BEGIN_QUOTE
 liquidoEst = cuotaEst + intEst – deduccionesEst
