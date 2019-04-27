@@ -25,7 +25,7 @@ intEst = algoritmo(intBrutos, INT_ESTADO)
 intAut = algoritmo(intBrutos, INT_AUTO)
 #+END_QUOTE
 #+BEGIN_QUOTE
-desDona = algoritmo(donacion, tiempo ? DONA0:DONA3)
+desDona = algoritmo(donacion, tiempo ? DONA3:DONA0)
 #+END_QUOTE
 #+BEGIN_QUOTE
 desDonaFinal = desDona < 0.1 * base ? desDona:0.1*base
