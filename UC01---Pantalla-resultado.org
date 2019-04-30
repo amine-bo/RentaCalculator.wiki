@@ -13,19 +13,8 @@
 \*\* Si la base es menor a MINIMO, se indicará el mensaje “Si las retribuciones provienen de un solo pagador, no hay obligación de hacer la declaración”. Si la base es menor a INFIMO, se indicará el mensaje “No hay obligación de hacer la declaración”.
 
 
-
-
 [[https://github.com/amine-bo/RentaCalculator/wiki/C%C3%A1lculos][Ver cálculos]]
+
 [[https://github.com/amine-bo/RentaCalculator/wiki/Constantes][Ver constantes]]
 
 
-
-
-
- 
-
-
-
-
-
-|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-final][Pantalla anterior]]|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Calcular-la-declaraci%C3%B3n-de-la-renta][Volver al UC01]]||
