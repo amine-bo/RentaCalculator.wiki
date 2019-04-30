@@ -5,7 +5,7 @@
 |bruto	|Salario bruto 	|Double	|>=0	|R|
 |retencion	|Retención %	|Double 	|0-100	|R|
 |contrato	|Tipo contrato	|Text	|Enum	|R|
-|Comunidad Autónoma	|Texto	|Enum	|R|
+||Comunidad Autónoma	|Texto	|Enum	|R|
 
 
 Como acompañante a Retención % podría ir
@@ -22,17 +22,7 @@ o
 |cotizado	|Cotizado	|Double	|>=0	|R|
 
 
-|Variable	|Nombre	|Tipo	|Restricciones	|R/O|
-|---|---|---|---|---|
-|bruto	|Salario bruto 	|Double	|>=0	|R|
-|retencion	|Retención %	|Double 	|0-100	|R si “Retenido” ausente|
-|retenido	|Retenido	|Double	|>=0	|R si “Retención %” ausente|
-|exentos	|Exentos	|Double	|>=0	|O|
-|contrato	|Tipo contrato	|Text	|Enum	|R si “% cotización” y “Cotizado” ausentes|
-|cotizacion	|% cotización	|Double	|0-100	|R si “Tipo contrato” y “Cotizado” ausentes|
-|cotizado	|Cotizado	|Double	|>=0	|R si “Tipo contrato” y “% cotización” ausentes|
-|extrasOrdinarias	|Horas extra ordinarias	|Integer	|>=0	|O, no necesario si "Cotizado" presente, podría ocultarse si se rellena "Cotizado"|
-|extrasFuerza	|Horas extra por fuerza mayor|	Integer	|>=0	|O, no necesario si "Cotizado" presente, podría ocultarse si se rellena "Cotizado"|
+
 
 Para calcular los datos ausentes:
 
@@ -47,7 +37,7 @@ cotizado = ( bruto + exentos )* cotizacion/100 + extrasOrdinarias * COTIZ_ORDIN/
 #+END_QUOTE
 
 
- Las constantes se consultan en servidor, en 2019, tienen los siguientes valores:
+ Las constantes se consultan en el properties, en 2018, tienen los siguientes valores:
 
 #+BEGIN_QUOTE
 CONTIN_COM = 4.70
@@ -65,7 +55,5 @@ COTIZ_FUERZA = 2.00
 valor(contrato) => INDEFINIDO=1.55, DEFINIDO=1.60
 #+END_QUOTE
 
-
-Si el servidor no devuelve un 201, se muestra un mensaje diciendo que se hará el cálculo a partir de los últimos datos registrados, indicando el año.
 
 ||[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Calcular-la-declaraci%C3%B3n-de-la-renta][Volver al UC01]]|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-2][Siguiente pantalla]]|
