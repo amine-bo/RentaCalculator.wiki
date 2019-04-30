@@ -6,12 +6,6 @@
 |Acredita necesitar ayuda de 3os o tener movilidad reducida?	|boolean	|boolean	|R si “Discapacidad” presente. Vacío si “Discapacidad” vacío|
 
 
-|Hijos	|Lista**	|< 5 & renta anual hijo < 8000€\*	|O|
-|\Edad	|Integer	|>=0 & (<25 OR discapacidad)	|R|
-|\Discapacidad	|Texto	|Enum	|O|
-|Ascendentes	|Apartado**	|	|O|
-|\Edad	|Integer	|>65 OR discapacidad	|R|
-|\Discapacidad	|Texto	|Enum	|O|
 
 
 
