@@ -1,119 +1,31 @@
 * Pantalla resultado
-Se muestran los resultados en negrita, según los siguientes cálculos
-#+BEGIN_QUOTE
-rendimientoPrevio = bruto – cotizado
-#+END_QUOTE
-#+BEGIN_QUOTE
-base = rendimientoPrevio – valor(mov) – deducibles
-#+END_QUOTE
-#+BEGIN_QUOTE
-cuotaEst = algoritmo(base, ESTADO) – algoritmo(gravamen, ESTADO)
-#+END_QUOTE
-#+BEGIN_QUOTE
-cuotaAut = algoritmo(base, AUTO) – algoritmo(gravamen, AUTO)
-#+END_QUOTE
-#+BEGIN_QUOTE
-tipoEst = cuotaEst / base * 100
-#+END_QUOTE
-#+BEGIN_QUOTE
-tipoAut = cuotaAut / base * 100
-#+END_QUOTE
-#+BEGIN_QUOTE
-intEst = algoritmo(intBrutos, INT_ESTADO)
-#+END_QUOTE
-#+BEGIN_QUOTE
-intAut = algoritmo(intBrutos, INT_AUTO)
-#+END_QUOTE
-#+BEGIN_QUOTE
-desDona = algoritmo(donacion, tiempo ? DONA3:DONA0)
-#+END_QUOTE
-#+BEGIN_QUOTE
-desDonaFinal = desDona < 0.1 * base ? desDona:0.1*base
-#+END_QUOTE
+|Variable|Nombre|Valor|Condición|
+|---|---|---|---|
+|cuotaLiquida|Cuota líquida|||
+|retenidoTotal|Total retenido|||
+|donacionEfectiva|Donación efectiva|Se muestra sólo si es diferente de 0|
+|resultado|Resultado||O este o el siguiente campo se muestran según \*|
+||Explicación del resultado|A devolver OR A pagar| se muestra en función del valor del resultado, el color se indica según \*|
+|tasaReal|Tasa real|%||
+||Información|\*\*||
+\* Si el resultado es positivo, se mostrará con fondo rojo, junto con el mensaje “a pagar”. Si el resultado es negativo, se mostrará con fondo verde, junto con el mensaje “a devolver”.
 
-*donacionEfectiva* = donacion - desDonaFinal
-
-#+BEGIN_QUOTE
-deduccionesEst = deduccEst + desDonaFinal/ 2
-#+END_QUOTE
-#+BEGIN_QUOTE
-deduccionesAut = deduccAut + desDonaFinal/ 2
-#+END_QUOTE
-#+BEGIN_QUOTE
-liquidoEst = cuotaEst + intEst – deduccionesEst
-#+END_QUOTE
-#+BEGIN_QUOTE
-liquidoAut = cuotaAut + intAut – deduccionesAut
-#+END_QUOTE
-*cuotaLiquida* = liquidoEst + liquidoAut (lo que hay que pagar)
-#+BEGIN_QUOTE
-#+END_QUOTE
-*retenidoTotal* = retenido + intReten(lo que ya se ha pagado)
-#+BEGIN_QUOTE
-#+END_QUOTE
-*resultado* = cuotaLiquida – retenidoTotal (la diferencia)
-#+BEGIN_QUOTE
-#+END_QUOTE
-*tasaEfectiva* = resultado / base
+\*\* Si la base es menor a MINIMO, se indicará el mensaje “Si las retribuciones provienen de un solo pagador, no hay obligación de hacer la declaración”. Si la base es menor a INFIMO, se indicará el mensaje “No hay obligación de hacer la declaración”.
 
 
 
-Si el resultado es positivo, se mostrará con fondo rojo, junto con el mensaje “a pagar”. Si el resultado es negativo, se mostrará con fondo verde, junto con el mensaje “a devolver”.
-Si la base es menor a MINIMO, se indicará el mensaje “Si las retribuciones provienen de un solo pagador, no hay obligación de hacer la declaración”. Si la base es menor a INFIMO, se indicará el mensaje “No hay obligación de hacer la declaración”.
- Las constantes se consultan en servidor, en 2019, tienen los siguientes valores:
 
-#+BEGIN_QUOTE
-MINIMO = 22000
-#+END_QUOTE
-#+BEGIN_QUOTE
-INFIMO = 12643
-#+END_QUOTE
-#+BEGIN_QUOTE
-valor(mov) => mov ? 2000 : 0;
-#+END_QUOTE
-#+BEGIN_QUOTE
-ESTADO = 12450-9.5, 20200-12, 35200-15, etc
-#+END_QUOTE
-#+BEGIN_QUOTE
-AUTO (Cataluña)= 17707.20-12, 33007.20-14, etc 
-#+END_QUOTE
-#+BEGIN_QUOTE
-INT_ESTADO = 6000-9.5, etc
-#+END_QUOTE
-#+BEGIN_QUOTE
-INT_AUTO = 6000-9.5, etc
-#+END_QUOTE
-#+BEGIN_QUOTE
-DONA0 = 150-75, infinito-30
-#+END_QUOTE
-#+BEGIN_QUOTE
-DONA3 = 150-75, infinito-35
-#+END_QUOTE
+[[https://github.com/amine-bo/RentaCalculator/wiki/C%C3%A1lculos][Ver cálculos]]
+[[https://github.com/amine-bo/RentaCalculator/wiki/Constantes][Ver constantes]]
 
 
-Si el servidor no devuelve un 201, se muestra un mensaje diciendo que se hará el cálculo a partir de los últimos datos registrados, indicando el año.
-El algoritmo se calcula según el siguiente ejemplo:
 
-#+BEGIN_QUOTE
-Entrada: 21000
-#+END_QUOTE
-#+BEGIN_QUOTE
-Lista: 9000-9.0, 20000-15, 30000-20, etc
-#+END_QUOTE
-#+BEGIN_QUOTE
-Algoritmo(entrada, lista) =>
-#+END_QUOTE
-#+BEGIN_QUOTE
-Entrada es mayor a 9000, así que los 9000 primeros, tributan al 9.0% => 9000*0.09 = 810
-#+END_QUOTE
-#+BEGIN_QUOTE
-Entrada es mayor a 20000, así que los 11000 siguientes (20000-9000), tributan al 15% => 11000*0.15 = 1650
-#+END_QUOTE
-#+BEGIN_QUOTE
-Entrada es menor a 30000, así que lo que queda sin tributar (21000-20000) tributa al 20% => 1000*0.20 = 200
-#+END_QUOTE
-#+BEGIN_QUOTE
-El resultado es 810 + 1650 + 200 = 2660
-#+END_QUOTE
+
+
+ 
+
+
+
+
 
 |[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-final][Pantalla anterior]]|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Calcular-la-declaraci%C3%B3n-de-la-renta][Volver al UC01]]||
