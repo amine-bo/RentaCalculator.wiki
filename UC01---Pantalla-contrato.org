@@ -24,36 +24,7 @@ o
 
 
 
-Para calcular los datos ausentes:
 
-#+BEGIN_QUOTE
-retenido = bruto * retencion / 100
-#+END_QUOTE
-#+BEGIN_QUOTE
-cotizacion = valor(contrato) [+ CONTIN_COM + FORMACION]
-#+END_QUOTE
-#+BEGIN_QUOTE
-cotizado = ( bruto + exentos )* cotizacion/100 + extrasOrdinarias * COTIZ_ORDIN/100 + extrasFuerza * COTIZ_FUERZA/100
-#+END_QUOTE
-
-
- Las constantes se consultan en el properties, en 2018, tienen los siguientes valores:
-
-#+BEGIN_QUOTE
-CONTIN_COM = 4.70
-#+END_QUOTE
-#+BEGIN_QUOTE
-FORMACION = 0.10
-#+END_QUOTE
-#+BEGIN_QUOTE
-COTIZ_ORDIN = 4.70
-#+END_QUOTE
-#+BEGIN_QUOTE
-COTIZ_FUERZA = 2.00
-#+END_QUOTE
-#+BEGIN_QUOTE
-valor(contrato) => INDEFINIDO=1.55, DEFINIDO=1.60
-#+END_QUOTE
 
 
 ||[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Calcular-la-declaraci%C3%B3n-de-la-renta][Volver al UC01]]|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-2][Siguiente pantalla]]|
