@@ -88,3 +88,5 @@ El resultado es 810 + 1650 + 200 = 2660
 #+END_QUOTE
 
 [[https://github.com/amine-bo/RentaCalculator/wiki/Constantes][Ver constantes]]
+
+|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-resultado][Ver pantalla resultado]]|
