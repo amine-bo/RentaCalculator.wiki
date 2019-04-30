@@ -3,3 +3,5 @@
 3. [[https://github.com/amine-bo/RentaCalculator/wiki/UC01-Pantalla-cohabitantes][Pantalla de cohabitantes (hijos, ascendientes, todos los campos son opcionales)]]
 4. [[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-extras-y-deducciones][Pantalla extras]]
 5. [[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-resultado][Pantalla presentando el resultado]]
+* [[https://github.com/amine-bo/RentaCalculator/wiki/C%C3%A1lculos][Ver cálculos]]
+* [[https://github.com/amine-bo/RentaCalculator/wiki/Constantes][Ver constantes]]
