@@ -44,3 +44,5 @@ DONA0 = 150-75, infinito-30
 #+BEGIN_QUOTE
 DONA3 = 150-75, infinito-35
 #+END_QUOTE
+
+|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-resultado][Ver pantalla resultado]]|
