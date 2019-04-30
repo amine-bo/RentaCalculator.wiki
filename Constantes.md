@@ -1,0 +1,46 @@
+Las constantes se buscan en un properties, para la declaración de 2018, tienen los siguientes valores:
+#+BEGIN_QUOTE
+CONTIN_COM = 4.70
+#+END_QUOTE
+#+BEGIN_QUOTE
+FORMACION = 0.10
+#+END_QUOTE
+#+BEGIN_QUOTE
+COTIZ_ORDIN = 4.70
+#+END_QUOTE
+#+BEGIN_QUOTE
+COTIZ_FUERZA = 2.00
+#+END_QUOTE
+#+BEGIN_QUOTE
+valor(contrato) => INDEFINIDO=1.55, DEFINIDO=1.60
+#+END_QUOTE
+#+BEGIN_QUOTE
+rendimientoPrevio = bruto – cotizado
+#+END_QUOTE
+#+BEGIN_QUOTE
+MINIMO = 22000
+#+END_QUOTE
+#+BEGIN_QUOTE
+INFIMO = 12643
+#+END_QUOTE
+#+BEGIN_QUOTE
+valor(mov) => mov ? 2000 : 0;
+#+END_QUOTE
+#+BEGIN_QUOTE
+ESTADO = 12450-9.5, 20200-12, 35200-15, etc
+#+END_QUOTE
+#+BEGIN_QUOTE
+AUTO (Cataluña)= 17707.20-12, 33007.20-14, etc 
+#+END_QUOTE
+#+BEGIN_QUOTE
+INT_ESTADO = 6000-9.5, etc
+#+END_QUOTE
+#+BEGIN_QUOTE
+INT_AUTO = 6000-9.5, etc
+#+END_QUOTE
+#+BEGIN_QUOTE
+DONA0 = 150-75, infinito-30
+#+END_QUOTE
+#+BEGIN_QUOTE
+DONA3 = 150-75, infinito-35
+#+END_QUOTE
