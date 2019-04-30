@@ -1,0 +1,88 @@
+Aquí, los cálculos necesarios, en negrita los resultados que se acabarán enseñando en la última pantlla.
+
+#+BEGIN_QUOTE
+retenido = bruto * retencion / 100
+#+END_QUOTE
+#+BEGIN_QUOTE
+cotizacion = valor(contrato) [+ CONTIN_COM + FORMACION]
+#+END_QUOTE
+#+BEGIN_QUOTE
+cotizado = ( bruto + exentos )* cotizacion/100 + extrasOrdinarias * COTIZ_ORDIN/100 + extrasFuerza * COTIZ_FUERZA/100
+#+END_QUOTE
+#+BEGIN_QUOTE
+base = rendimientoPrevio – valor(mov) – deducibles
+#+END_QUOTE
+#+BEGIN_QUOTE
+cuotaEst = algoritmo(base, ESTADO) – algoritmo(gravamen, ESTADO)
+#+END_QUOTE
+#+BEGIN_QUOTE
+cuotaAut = algoritmo(base, AUTO) – algoritmo(gravamen, AUTO)
+#+END_QUOTE
+#+BEGIN_QUOTE
+tipoEst = cuotaEst / base * 100
+#+END_QUOTE
+#+BEGIN_QUOTE
+tipoAut = cuotaAut / base * 100
+#+END_QUOTE
+#+BEGIN_QUOTE
+intEst = algoritmo(intBrutos, INT_ESTADO)
+#+END_QUOTE
+#+BEGIN_QUOTE
+intAut = algoritmo(intBrutos, INT_AUTO)
+#+END_QUOTE
+#+BEGIN_QUOTE
+desDona = algoritmo(donacion, tiempo ? DONA3:DONA0)
+#+END_QUOTE
+#+BEGIN_QUOTE
+desDonaFinal = desDona < 0.1 * base ? desDona:0.1*base
+#+END_QUOTE
+
+*donacionEfectiva* = donacion - desDonaFinal
+
+#+BEGIN_QUOTE
+deduccionesEst = deduccEst + desDonaFinal/ 2
+#+END_QUOTE
+#+BEGIN_QUOTE
+deduccionesAut = deduccAut + desDonaFinal/ 2
+#+END_QUOTE
+#+BEGIN_QUOTE
+liquidoEst = cuotaEst + intEst – deduccionesEst
+#+END_QUOTE
+#+BEGIN_QUOTE
+liquidoAut = cuotaAut + intAut – deduccionesAut
+#+END_QUOTE
+*cuotaLiquida* = liquidoEst + liquidoAut (lo que hay que pagar)
+#+BEGIN_QUOTE
+#+END_QUOTE
+*retenidoTotal* = retenido + intReten(lo que ya se ha pagado)
+#+BEGIN_QUOTE
+#+END_QUOTE
+*resultado* = cuotaLiquida – retenidoTotal (la diferencia)
+#+BEGIN_QUOTE
+#+END_QUOTE
+*tasaEfectiva* = resultado / base
+
+
+El algoritmo se calcula según el siguiente ejemplo:
+
+#+BEGIN_QUOTE
+Entrada: 21000
+#+END_QUOTE
+#+BEGIN_QUOTE
+Lista: 9000-9.0, 20000-15, 30000-20, etc
+#+END_QUOTE
+#+BEGIN_QUOTE
+Algoritmo(entrada, lista) =>
+#+END_QUOTE
+#+BEGIN_QUOTE
+Entrada es mayor a 9000, así que los 9000 primeros, tributan al 9.0% => 9000*0.09 = 810
+#+END_QUOTE
+#+BEGIN_QUOTE
+Entrada es mayor a 20000, así que los 11000 siguientes (20000-9000), tributan al 15% => 11000*0.15 = 1650
+#+END_QUOTE
+#+BEGIN_QUOTE
+Entrada es menor a 30000, así que lo que queda sin tributar (21000-20000) tributa al 20% => 1000*0.20 = 200
+#+END_QUOTE
+#+BEGIN_QUOTE
+El resultado es 810 + 1650 + 200 = 2660
+#+END_QUOTE
