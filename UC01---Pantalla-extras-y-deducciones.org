@@ -1,4 +1,4 @@
-* Pantalla final (pre-cálculo)
+* Pantalla extras y deducciones
 |Variable	|Nombre	|Tipo	|Restricciones	|R/O|
 |---|---|---|---|---|
 |deduccEst		|Deducciones	|Double	|>=0	|R|
