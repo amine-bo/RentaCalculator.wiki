@@ -1,21 +1,18 @@
 * Pantalla final (pre-cálculo)
 |Variable	|Nombre	|Tipo	|Restricciones	|R/O|
 |---|---|---|---|---|
-|	|Intereses	|Apartado\*\*	|	|O|
-|intNetos		|\Intereses netos	|Double	|>=0	|O si “Intereses brutos” y "Intereses retenidos" presentes|
-|intBrutos		|\Intereses brutos	|Double	|>=0	|O si “Intereses netos” y “Intereses retenidos” presentes|
-|intReten		|\Intereses retenidos	|Double	|>=0	|O si “Intereses brutos” y "Intereses netos" presentes|
-|	|Donaciones	|Apartado\*\*	|	|O|
-|donacion		|\Total donado	|Double	|>=0	|R|
-|tiempo		|\Más de 3 años donando?	|boolean	|boolean	|O|
-|	|Deducciones estatales	|Apartado\*\*	|	|O|
-|deduccEst		|\Deducciones	|Double	|>=0	|R|
-|	|Deducciones autonómicas	|Apartado\*\*	|	|O|
-|deduccAut		|\Deducciones	|Double	|>=0	|R|
+|deduccEst		|Deducciones	|Double	|>=0	|R|
+|deduccAut		|Deducciones	|Double	|>=0	|R|
 |mov	|Movilidad geográfica	|Boolean	|boolean	|O|
-|	|Otros gastos deducibles	|Apartado\*\*	|	|O|
-|deducibles		|\Gastos deducibles	|Double	|>=0	|R|
-\*\* Podría ser un botón que abriese una sub-página
+|intBrutos		|Intereses brutos	|Double	|>=0	|O|
+|donacion		|Total donado	|Double	|>=0	|R|
+|tiempo		|Más de 3 años donando?	|boolean	|boolean	|O|
+
+Como alternativa a Intereses brutos, podría estar
+
+|intNetos		|\Intereses netos	|Double	|>=0	|O|
+|intReten		|\Intereses retenidos	|Double	|>=0	|O|
+
 #+BEGIN_QUOTE
 intBrutos = intReten + intNetos
 #+END_QUOTE
