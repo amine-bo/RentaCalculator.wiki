@@ -10,8 +10,8 @@
 
 Como alternativa a Intereses brutos, podría estar
 
-|intNetos		|\Intereses netos	|Double	|>=0	|O|
-|intReten		|\Intereses retenidos	|Double	|>=0	|O|
+|intNetos		|Intereses netos	|Double	|>=0	|O|
+|intReten		|Intereses retenidos	|Double	|>=0	|O|
 
 #+BEGIN_QUOTE
 intBrutos = intReten + intNetos
