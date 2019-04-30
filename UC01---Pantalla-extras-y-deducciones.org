@@ -17,4 +17,4 @@ Como alternativa a Intereses brutos, podría estar
 intBrutos = intReten + intNetos
 #+END_QUOTE
 
-|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-2][Pantalla anterior]]|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Calcular-la-declaraci%C3%B3n-de-la-renta][Volver al UC01]]|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-resultado][Pantalla siguiente]]|
+|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Calcular-la-declaraci%C3%B3n-de-la-renta][Volver al menú]]|
