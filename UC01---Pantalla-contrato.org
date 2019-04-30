@@ -27,4 +27,4 @@ o
 
 
 
-||[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Calcular-la-declaraci%C3%B3n-de-la-renta][Volver al UC01]]|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Pantalla-2][Siguiente pantalla]]|
+|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Calcular-la-declaraci%C3%B3n-de-la-renta][Volver al menú]]|
