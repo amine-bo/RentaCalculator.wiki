@@ -6,3 +6,6 @@
 |Hijos menores de 25 años o con discapacidad|int|>=0|O|
 |Ascendientes mayores de 65 años o con discapacidad|int|>=0|O|
 |Ascendientes mayores de 75 años|int|>=0|O|
+
+
+|[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Calcular-la-declaraci%C3%B3n-de-la-renta][Volver al menú]]|
