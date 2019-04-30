@@ -1,4 +1,4 @@
-* UC01 Calcular la renta
+# UC01 Calcular la renta
 
 Aquí están las pantallas, por orden:
 
