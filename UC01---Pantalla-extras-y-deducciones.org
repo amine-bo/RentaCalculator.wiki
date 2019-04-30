@@ -1,11 +1,11 @@
 * Pantalla extras y deducciones
 |Variable	|Nombre	|Tipo	|Restricciones	|R/O|
 |---|---|---|---|---|
-|deduccEst		|Deducciones	|Double	|>=0	|R|
-|deduccAut		|Deducciones	|Double	|>=0	|R|
+|deduccEst		|Deducciones	|Double	|>=0	|O|
+|deduccAut		|Deducciones	|Double	|>=0	|O|
 |mov	|Movilidad geográfica	|Boolean	|boolean	|O|
 |intBrutos		|Intereses brutos	|Double	|>=0	|O|
-|donacion		|Total donado	|Double	|>=0	|R|
+|donacion		|Total donado	|Double	|>=0	|O|
 |tiempo		|Más de 3 años donando?	|boolean	|boolean	|O|
 
 Como alternativa a Intereses brutos, podría estar
