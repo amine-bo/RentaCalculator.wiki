@@ -1,11 +1,11 @@
 * Pantalla cohabitantes
 
-|Nombre	|Tipo	|Restricciones	|R/O|
+|Nombre	|Tipo	|Restricciones	|R/O|Ayuda|
 |---|---|---|---|
-|Hijos menores de 3 años|int|>=0|O|
-|Hijos menores de 25 años o con discapacidad|int|>=0|O|
-|Ascendientes mayores de 65 años o con discapacidad|int|>=0|O|
-|Ascendientes mayores de 75 años|int|>=0|O|
+|Hijos menores de 3 años|int|>=0|O|Cantidad de hijos a su cargo que tenga menos de 3 años y que vivan con usted|
+|Hijos menores de 25 años o con discapacidad|int|>=0|O|Cantidad de hijos a su cargo, que vivan con usted, menores de 25 años o que tengan alguna discapacidad, a su cargo. Incluir aquí también los menores de 3 años|
+|Ascendientes mayores de 65 años o con discapacidad|int|>=0|O|Ascendientes a su cargo, que vivan con usted, que tengan más de 65 años o presenten una discapacidad y que tengan menos de 75 años|
+|Ascendientes mayores de 75 años|int|>=0|O|Ascendientes a su cargo, que vivan con usted y tengan más de 75 años|
 
 
 |[[https://github.com/amine-bo/RentaCalculator/wiki/UC01---Calcular-la-declaraci%C3%B3n-de-la-renta][Volver al menú]]|
