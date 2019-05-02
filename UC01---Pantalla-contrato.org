@@ -2,7 +2,7 @@
 
 |Variable	|Nombre	|Tipo	|Restricciones	|R/O|Ayuda|
 |---|---|---|---|---|---|
-|bruto	|Salario bruto 	|Double	|>=0	|R|Salario bruto anual, es el salario anual sin descontar impuestos. Figura en el contrato de trabajo|
+|bruto	|Salario bruto 	|Double	|>=0	|R|Salario bruto anual, es el salario anual sin descontar impuestos. Figura en el contrato|
 |retencion	|Retención %	|Double 	|0-100	|R|Retención de IRPF aplicado en el salario. Aparece en cada nómina|
 |contrato	|Tipo contrato	|Text	|Enum	|R|Tipo de contrato: indefinido o temporal|
 ||Comunidad Autónoma	|Texto	|Enum	|R|Comunidad autónoma de residencia|
