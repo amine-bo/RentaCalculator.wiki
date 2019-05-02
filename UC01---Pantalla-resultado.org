@@ -15,7 +15,7 @@
 \*\*\* Se podría quizás indicar la donación efectiva por mes, en vez del resultado total
 
 
-Se podría poner un botón abajo del todo estilo "Qué te parece el resultado?", para que el usuario pueda darnos una opinión como: resultado muy diferente/parecido al real, poco/bastante intuitivo, fácil/complejo, etc.
+Se podría poner un botón abajo del todo estilo "Qué te parece el resultado?", para que el usuario pueda darnos una opinión como: resultado muy diferente/parecido al real, poco/bastante intuitivo, fácil/complejo, falta el concepto X, etc.
 
 [[https://github.com/amine-bo/RentaCalculator/wiki/C%C3%A1lculos][Ver cálculos]]
 
