@@ -1,8 +1,8 @@
 * Pantalla extras y deducciones
 |Variable	|Nombre	|Tipo	|Restricciones	|R/O|Ayuda|
 |---|---|---|---|---|---|
-|deduccEst		|Deducciones	|Double	|>=0	|O|Deducciones del Estado por diversos conceptos, a los que pueda optar|
-|deduccAut		|Deducciones	|Double	|>=0	|O|Deducciones de la Comunidad Autónoma en la que resida, por diversos conceptos, a los que pueda optar|
+|deduccEst		|Deducciones	|Double	|>=0	|O|Deducciones del Estado por diversos conceptos, a los que pueda optar. Consulte en la web de Hacienda qué conceptos se aplican este año|
+|deduccAut		|Deducciones	|Double	|>=0	|O|Deducciones de la Comunidad Autónoma en la que resida, por diversos conceptos, a los que pueda optar. Consulte en la web de Hacienda qué conceptos se aplican este año|
 |mov	|Movilidad geográfica	|Boolean	|boolean	|O|Marque si ha estado inscrito en su oficina de empleo, aceptado un puesto de trabajo en un municipio diferente al de su residencia habitual y que haya tenido que trasladar su residencia habitual de municipio por ello|
 |intBrutos		|Intereses brutos	|Double	|>=0	|O|Intereses brutos (sin descontar los impuestos) percibidos por diferentes conceptos como una cuenta plazo fijo, inversiones, etc|
 |donacion		|Total donado	|Double	|>=0	|O|Total donado a ONGs|
