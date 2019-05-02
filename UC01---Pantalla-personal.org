@@ -1,9 +1,9 @@
 * Pantalla situación personal
-|Nombre	|Tipo	|Restricciones	|R/O|
-|---|---|---|---|
-|Edad	|Integer	|>12?	|R|
-|Discapacidad	|Texto	|Enum	|O|
-|Acredita necesitar ayuda de 3os o tener movilidad reducida?	|boolean	|boolean	|R si “Discapacidad” presente. Vacío si “Discapacidad” vacío|
+|Nombre	|Tipo	|Restricciones	|R/O|Ayuda|
+|---|---|---|---|--|
+|Edad	|Integer	|>12?	|R|Edad del contribuyente|
+|Discapacidad	|Texto	|Enum	|O|Discapacidad del contribuyente|
+|Acredita necesitar ayuda de 3os o tener movilidad reducida?	|boolean	|boolean	|R si “Discapacidad” presente. Vacío si “Discapacidad” vacío|Seleccione si puede acreditar que necesita ayuda de terceras personas o si presenta movilidad reducida|
 
 
 
