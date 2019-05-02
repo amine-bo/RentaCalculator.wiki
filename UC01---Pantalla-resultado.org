@@ -3,15 +3,16 @@
 |---|---|---|---|
 |cuotaLiquida|Cuota líquida|||Esto es lo que se calcula que en realidad debe pagar en concepto de IRPF|
 |retenidoTotal|Total retenido|||Esto es lo que se le ha retenido en total en concepto de IRPF|
-|donacionEfectiva|Donación efectiva|Se muestra sólo si es diferente de 0||Esto es lo que realmente ha donado a la ONG, lo demás se le ha descontado de la carga de IRPF, siendo la administración quién ha pagado esa cantidad a la ONG|
+|donacionEfectiva|Donación efectiva \*\*\*|Se muestra sólo si es diferente de 0||Esto es lo que realmente ha donado a la ONG, lo demás se le ha descontado de la carga de IRPF, siendo la administración quién ha pagado esa cantidad a la ONG|
 |resultado|Resultado||O este o el siguiente campo se muestran según \*|Esta es la diferencia entre lo que tiene que pagar y lo que ha pagado en concepto de IRPF|
-||Explicación del resultado|A devolver OR A pagar| se muestra en función del valor del resultado, el color se indica según \*||
+||Explicación del resultado|"A devolver" OR "A pagar"| se muestra en función del valor del resultado, el color se indica según \*||
 |tasaReal|Tasa real|%||Esta es la tasa de retención de IRPF que debería haber tenido en este ejercicio para que el resultado de la declaración fuese 0, es decir, para no tener que pagar nada durante la declaración de la renta ni tener que recibir de Hacienda lo retenido de más|
 ||Información|\*\*|||
 \* Si el resultado es positivo, se mostrará con fondo rojo, junto con el mensaje “a pagar”. Si el resultado es negativo, se mostrará con fondo verde, junto con el mensaje “a devolver”.
 
 \*\* Si la base es menor a MINIMO, se indicará el mensaje “Si las retribuciones provienen de un solo pagador, no hay obligación de hacer la declaración”. Si la base es menor a INFIMO, se indicará el mensaje “No hay obligación de hacer la declaración”.
 
+\*\*\* Se podría quizás indicar la donación efectiva por mes, en vez del resultado total
 
 [[https://github.com/amine-bo/RentaCalculator/wiki/C%C3%A1lculos][Ver cálculos]]
 
