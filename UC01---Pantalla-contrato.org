@@ -1,25 +1,25 @@
 * Pantalla contrato
 
-|Variable	|Nombre	|Tipo	|Restricciones	|R/O|
-|---|---|---|---|---|
-|bruto	|Salario bruto 	|Double	|>=0	|R|
-|retencion	|Retención %	|Double 	|0-100	|R|
-|contrato	|Tipo contrato	|Text	|Enum	|R|
-||Comunidad Autónoma	|Texto	|Enum	|R|
+|Variable	|Nombre	|Tipo	|Restricciones	|R/O|Ayuda|
+|---|---|---|---|---|---|
+|bruto	|Salario bruto 	|Double	|>=0	|R|Salario bruto anual, es el salario anual sin descontar impuestos. Figura en el contrato de trabajo|
+|retencion	|Retención %	|Double 	|0-100	|R|Retención de IRPF aplicado en el salario. Aparece en cada nómina|
+|contrato	|Tipo contrato	|Text	|Enum	|R|Tipo de contrato: indefinido o temporal|
+||Comunidad Autónoma	|Texto	|Enum	|R|Comunidad autónoma de residencia|
 
 
 Como acompañante a Retención % podría ir
-|extrasOrdinarias	|Horas extra ordinarias	|Integer	|>=0	|O, no necesario si "Cotizado" presente, podría ocultarse si se rellena "Cotizado"|
-|extrasFuerza	|Horas extra por fuerza mayor|	Integer	|>=0	|O, no necesario si "Cotizado" presente, podría ocultarse si se rellena "Cotizado"|
-|exentos	|Exentos	|Double	|>=0	|O|
+|extrasOrdinarias	|Horas extra ordinarias	|Integer	|>=0	|O, no necesario si "Cotizado" presente, podría ocultarse si se rellena "Cotizado"|Horas extras realizadas durante el año, con carácter ordinario|
+|extrasFuerza	|Horas extra por fuerza mayor|	Integer	|>=0	|O, no necesario si "Cotizado" presente, podría ocultarse si se rellena "Cotizado"|Horas extras realizadas durante el año, con carácter de fuerza mayor|
+|exentos	|Exentos	|Double	|>=0	|O|Conceptos exentos de IRPF, como podrían ser tickets restaurante, bonos de transporte o otros pluses|
 
 Como alternativa a Retención % podría ir
-|retenido	|Retenido	|Double	|>=0	|R|
+|retenido	|Retenido	|Double	|>=0	|R|Total retenido en € por concepto de IRPF|
 
 Como alternativa a Contrato, podría ir:
-|cotizacion	|% cotización	|Double	|0-100	|R|
+|cotizacion	|% cotización	|Double	|0-100	|R|Suma de los % de cotización aplicados en la nómina|
 o
-|cotizado	|Cotizado	|Double	|>=0	|R|
+|cotizado	|Cotizado	|Double	|>=0	|R|Total cotizado en €|
 
 
 
