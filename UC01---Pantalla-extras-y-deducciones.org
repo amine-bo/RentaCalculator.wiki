@@ -1,17 +1,17 @@
 * Pantalla extras y deducciones
-|Variable	|Nombre	|Tipo	|Restricciones	|R/O|
-|---|---|---|---|---|
-|deduccEst		|Deducciones	|Double	|>=0	|O|
-|deduccAut		|Deducciones	|Double	|>=0	|O|
-|mov	|Movilidad geográfica	|Boolean	|boolean	|O|
-|intBrutos		|Intereses brutos	|Double	|>=0	|O|
-|donacion		|Total donado	|Double	|>=0	|O|
-|tiempo		|Más de 3 años donando?	|boolean	|boolean	|O|
+|Variable	|Nombre	|Tipo	|Restricciones	|R/O|Ayuda|
+|---|---|---|---|---|---|
+|deduccEst		|Deducciones	|Double	|>=0	|O|Deducciones del Estado por diversos conceptos, a los que pueda optar|
+|deduccAut		|Deducciones	|Double	|>=0	|O|Deducciones de la Comunidad Autónoma en la que resida, por diversos conceptos, a los que pueda optar|
+|mov	|Movilidad geográfica	|Boolean	|boolean	|O|Marque si ha estado inscrito en su oficina de empleo, aceptado un puesto de trabajo en un municipio diferente al de su residencia habitual y que haya tenido que trasladar su residencia habitual de municipio por ello|
+|intBrutos		|Intereses brutos	|Double	|>=0	|O|Intereses brutos (sin descontar los impuestos) percibidos por diferentes conceptos como una cuenta plazo fijo, inversiones, etc|
+|donacion		|Total donado	|Double	|>=0	|O|Total donado a ONGs|
+|tiempo		|Más de 3 años donando?	|boolean	|boolean	|O|Marque si ha donado durante más de 3 años seguidos a una ONG|
 
 Como alternativa a Intereses brutos, podría estar
 
-|intNetos		|Intereses netos	|Double	|>=0	|O|
-|intReten		|Intereses retenidos	|Double	|>=0	|O|
+|intNetos		|Intereses netos	|Double	|>=0	|O|Intereses reales (impuestos descontados) percibidos por diferentes conceptos como une cuenta plazo fijo, inversiones, etc|
+|intReten		|Intereses retenidos	|Double	|>=0	|O|Intereses retenidos en concepto de impuesto por conceptos como una cuenta plazo fijo, inversiones, etc|
 
 #+BEGIN_QUOTE
 intBrutos = intReten + intNetos
