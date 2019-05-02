@@ -1,10 +1,10 @@
 * Pantalla resultado
 |Variable|Nombre|Valor|Condición|Explicación|
 |---|---|---|---|
-|cuotaLiquida|Cuota líquida|||Esto es lo que se calcula que en realidad debe pagar en concepto de IRPF|
-|retenidoTotal|Total retenido|||Esto es lo que se le ha retenido en total en concepto de IRPF|
+|cuotaLiquida|Cuota líquida|||Esto es lo que se calcula que en realidad debe pagar en concepto de IRPF a Hacienda|
+|retenidoTotal|Total retenido|||Esto es lo que se le ha retenido en total en concepto de IRPF (Hacienda le ha retenido en cada nómina una cantidad en previsión de lo que realmente tiene que pagar)|
 |donacionEfectiva|Donación efectiva \*\*\*|Se muestra sólo si es diferente de 0||Esto es lo que realmente ha donado a la ONG, lo demás se le ha descontado de la carga de IRPF, siendo entonces la administración quién ha pagado la diferencia a la ONG|
-|resultado|Resultado||O este o el siguiente campo se muestran según \*|Esta es la diferencia entre lo que tiene que pagar y lo que ha pagado en concepto de IRPF|
+|resultado|Resultado||O este o el siguiente campo se muestran según \*|Esta es la diferencia entre lo que tiene que pagar y lo que se la retenido en concepto de IRPF.|
 ||Explicación del resultado|"A devolver" OR "A pagar"| se muestra en función del valor del resultado, el color se indica según \*||
 |tasaReal|Tasa real|%||Esta es la tasa de retención de IRPF que debería haber tenido en este ejercicio para que el resultado de la declaración fuese 0, es decir, para no tener que pagar nada durante la declaración de la renta ni tener que recibir de Hacienda lo retenido de más|
 ||Información|\*\*|||
