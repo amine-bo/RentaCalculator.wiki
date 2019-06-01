@@ -60,7 +60,7 @@ liquidoAut = cuotaAut + intAut – deduccionesAut
 *resultado* = cuotaLiquida – retenidoTotal (la diferencia)
 #+BEGIN_QUOTE
 #+END_QUOTE
-*tasaEfectiva* = resultado / base
+*tasaEfectiva* = cuotaLiquida/ salarioBruto
 
 
 El algoritmo se calcula según el siguiente ejemplo:
